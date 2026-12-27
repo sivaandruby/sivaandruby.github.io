@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Siva &amp; Ruby's Wedding</title>
+<meta name="claude:search" content="A wedding invitation for Siva and Ruby at Hickory on Penang Hill, 3 February 2027. Guests scroll through an animated timeline and travel details, open a map and add photos to a shared album. Warm cream colours, built for phones.">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf4e4;--sand:#f3ddae;--ink:#3b2f25;--soft:#857360;--accent:#b9783a}
+body{margin:0;background:linear-gradient(var(--bg),var(--sand) 55%,var(--bg));color:var(--ink);font:16px/1.6 Marcellus,Georgia,serif;text-align:center;overflow-x:hidden}
+.wrap{max-width:520px;margin:0 auto}
+h2,.script{font-family:Allura,cursive;font-weight:400}
+h2{font-size:3rem;margin:0 0 20px;line-height:1.1}
+section{padding:56px 24px}
+.cap{letter-spacing:.3em;text-transform:uppercase;font-size:.75rem;color:var(--soft)}
+a.btn{display:inline-block;margin-top:18px;padding:14px 28px;border-radius:40px;background:var(--ink);color:var(--bg);text-decoration:none;transition:transform .2s}
+a.btn:active{transform:scale(.96)}
+.js .r{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .r.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .r{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<style>
+.hero{position:relative;overflow:hidden}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;transform-origin:50% 35%;will-change:transform}
+.hero::after{content:"";position:absolute;inset:78% 0 -1px;background:linear-gradient(transparent,var(--bg))}
+.title{position:relative;margin-top:-8px;padding:0 16px 16px}
+.title h1{font:400 4.2rem/1.1 Allura,cursive;margin:0 0 8px;animation:up 1.1s .15s both}
+.title p{margin:4px 0;animation:up 1.1s .4s both}
+.date{font-size:1.5rem;letter-spacing:.12em}
+.hint{display:block;margin:28px auto 0;width:1px;height:44px;background:var(--accent);animation:drip 2s ease-in-out infinite;transform-origin:top}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+@keyframes drip{0%{transform:scaleY(0);opacity:1}60%{transform:scaleY(1);opacity:1}100%{transform:scaleY(1);opacity:0}}
+</style>
+<header>
+<div class="hero"><img id="photo" src="hero.jpg" width="1264" height="1264" alt="Painted portrait of Siva and Ruby smiling cheek to cheek"></div>
+<div class="title">
+<p class="cap">We're getting married</p>
+<h1>Siva &amp; Ruby</h1>
+<p class="date">3 February 2027</p>
+<p class="cap">Wednesday · Arrive 10 am</p>
+<p>Hickory on Penang Hill</p>
+<span class="hint" aria-hidden="true"></span>
+</div>
+</header>
+<style>
+.pair{display:flex;gap:12px;padding:24px 16px}
+.pair figure{flex:1;margin:0;min-width:0}
+.pair figure+figure{margin-top:36px}
+.pic{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 12px 32px rgba(120,85,40,.18)}
+.pair figcaption{font:2rem Allura,cursive;margin-top:6px}
+.js .pair .r{transform:translateX(-36px)}.js .pair .r+.r{transform:translateX(36px)}.js .pair .r.in{transform:none}
+.wide{overflow:hidden;margin:8px 0}
+.wide img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;transform:scale(1.15);transition:transform 2.4s cubic-bezier(.2,.7,.2,1)}
+.js .wide.r{transform:none}.wide.in img{transform:scale(1)}
+.swipe{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 11% 36px;scrollbar-width:none}
+.swipe img{flex:0 0 78%;min-width:0;width:78%;aspect-ratio:2/3;object-fit:cover;scroll-snap-align:center}
+</style>
+<div class="pair">
+<figure class="r"><img class="pic" src="siva.jpg" width="700" height="1050" alt="Siva"><figcaption>Siva</figcaption></figure>
+<figure class="r"><img class="pic" src="ruby.jpg" width="700" height="1050" alt="Ruby"><figcaption>Ruby</figcaption></figure>
+</div>
+<style>
+.line{list-style:none;margin:0;padding:0;position:relative;text-align:left}
+.line::before,.line::after{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:#d9c49a}
+.line::after{background:var(--accent);transform:scaleY(var(--p,1));transform-origin:top}
+.line li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.line li::before{content:"";position:absolute;z-index:1;left:1px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);transition:background .4s,transform .4s}
+.line li.in::before{background:var(--accent);transform:scale(1.25)}
+.line div{background:rgba(255,251,240,.65);border-radius:18px;padding:12px 18px;box-shadow:0 6px 24px rgba(120,85,40,.1)}
+.line b{display:block;font-weight:400;color:var(--accent);font-size:.9rem}
+</style>
+<section>
+<h2 class="r">Our day</h2>
+<ol class="line" id="line">
+<li class="r"><div><b>10 am</b>Welcome &amp; light bites</div></li>
+<li class="r"><div><b>11 am</b>Ceremony</div></li>
+<li class="r"><div><b>12.30 pm</b>Lunch</div></li>
+<li class="r"><div><b>1.30 pm</b>First dance</div></li>
+<li class="r"><div><b>2 pm</b>Cake</div></li>
+<li class="r"><div><b>4 pm</b>Send-off</div></li>
+</ol>
+</section>
+<div class="wide r"><img src="wide.jpg" width="1300" height="1950" alt="Siva and Ruby back to back, laughing" loading="lazy"></div>
+<section>
+<h2 class="r">Dress code</h2>
+<p class="r">Join us in your best white<br>business casual</p>
+</section>
+<section>
+<h2 class="r">Getting there</h2>
+<p class="r">Hickory is up on Penang Hill. Please take the Penang Hill train, or ride the jeep we are hiring for the day.</p>
+<p class="r cap">Jeep pick-up and times to follow<br>Please allow extra travel time</p>
+<p class="r">Jalan Bukit Bendera, Lower Tunnel Road, 11500 Ayer Itam, Pulau Pinang, Malaysia</p>
+<a class="btn r" href="https://www.google.com/maps/search/?api=1&amp;query=Hickory+Penang+Hill" target="_blank" rel="noopener">Open in Google Maps</a>
+</section>
+<h2 class="r">Us</h2>
+<div class="swipe r" tabindex="0" aria-label="Photos, swipe sideways">
+<img class="pic" src="g1.jpg" alt="Siva and Ruby sitting together">
+<img class="pic" src="g2.jpg" alt="Siva with his arm around Ruby">
+<img class="pic" src="g3.jpg" alt="Siva and Ruby in a studio portrait">
+</div>
+<section>
+<h2 class="r">Share the joy</h2>
+<p class="r">Add the photos you take on the day to our shared album.</p>
+<a class="btn r" href="https://photos.app.goo.gl/yF3kxoDdDEbHpS5L6" target="_blank" rel="noopener">Open the photo album</a>
+</section>
+</div>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.r').forEach(e=>io.observe(e));
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,photo=document.getElementById('photo'),line=document.getElementById('line');
+let wait=false;
+function move(){wait=false;if(calm)return;
+photo.style.transform='translateY('+Math.min(scrollY,500)*.18+'px) scale('+(1+Math.min(scrollY,500)*.00025)+')';
+const r=line.getBoundingClientRect();line.style.setProperty('--p',Math.max(0,Math.min(1,(innerHeight*.75-r.top)/r.height)))}
+addEventListener('scroll',()=>{if(!wait){wait=true;requestAnimationFrame(move)}},{passive:true});move();
+</script>
+</body>
+</html>
